@@ -1,6 +1,7 @@
 import { runBars } from './vendor/makefun-bars.ts';
 
 // b222 sniper: equal-weight core sleeve + single dip sniper + tiny SPYX pacer.
+// Cash reserve stays untouched; every lot is tracked by client_id so exits sell only their own qty.
 const SYMS = ['NVDAX', 'QQQX', 'SPYX', 'TSLAX'];
 const MIC = 1000000n;
 const SLEEVE_TOTAL = 698n * MIC;
